@@ -1,0 +1,16 @@
+# Kernel Build-Artefakte
+*.o
+*.ko
+*.mod
+*.mod.c
+*.mod.o
+*.cmd
+modules.order
+Module.symvers
+
+# Node.js
+node_modules/
+frontend/dist/
+
+# Logs
+*.log
